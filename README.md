@@ -72,9 +72,8 @@ alt.bank (Alt Bank) is a Brazilian fintech providing a fully integrated, turnkey
 
 Everything profiled for Alt Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alt-bank/](https://apis.io/providers/alt-bank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (4)
+### APIs (3)
 
-- [GUARD API](https://apis.io/apis/alt-bank/guard-api/) — Real-time consumer credit underwriting / risk-assessment API. Partners POST an underwriting request for a credit-card applicant and receive a Guard Score,…
 - [CC Integration API](https://apis.io/apis/alt-bank/cc-integration-api/) — Credit-card module integration API (private, partner B2B) for issuing and managing alt.bank white-label credit cards.
 - [SDK KYC API](https://apis.io/apis/alt-bank/sdk-kyc-api/) — Identity verification / KYC SDK and API for onboarding and verifying applicants as part of the alt.bank credit and card flows.
 - [Alt Bank Underwriting API](https://apis.io/apis/alt-bank/alt-bank-underwriting-api/) — Credit underwriting and risk scoring for partner card issuance.
@@ -95,11 +94,37 @@ Model Context Protocol servers that expose the API to agents.
 
 - [alt-bank](https://apis.io/servers/alt-bank/alt-bank/)
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Alt Bank Agentic Access](https://apis.io/agentic-access/alt-bank/alt-bank-agentic-access/)
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [UnderwritingAck](https://apis.io/schemas/alt-bank/alt-bank-underwriting-ack/)
+- [UnderwritingRequest](https://apis.io/schemas/alt-bank/alt-bank-underwriting-request/)
+- [UnderwritingRequestDTO](https://apis.io/schemas/alt-bank/alt-bank-underwriting-request-dto/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Alt Bank Context](https://apis.io/jsonld/alt-bank/alt-bank-context/)
+
 #### Collections (1)
 
 Postman and Open Collection request collections.
 
 - [alt.bank GUARD Underwriting API](https://apis.io/collections/alt-bank/open-alt-bank-underwriting-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Alt Bank API Rules](https://apis.io/rules/alt-bank/alt-bank-rules/)
 
 #### Security (2)
 
@@ -112,26 +137,27 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://altbank.ai/en/)
+- [Website](https://altbank.ai)
 - [Documentation](https://developers.altbank.ai/docs/guard-api)
 - [Getting started](https://developers.altbank.ai/docs/getting-started)
 - [API reference](https://developers.altbank.ai/docs/guard)
 - [Support](https://altbank.ai/en/contact-us/)
+- [Privacy policy](https://www.novutech.com.br/privacidade.html)
 
 ## API Evangelist rating
 
-**Kin Score 23.5** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.3** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 57.6 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 18.5 |
 | Access clarity | 0.0 |
 
-**Agent readiness 20.7** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -144,7 +170,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -154,8 +180,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.7** — Payments
+**Regulatory alignment 5.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alt-bank/](https://apis.io/providers/alt-bank/).
 

@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-alt.bank (Alt Bank) is a Brazilian fintech providing a fully integrated, turnkey credit-card and consumer-credit platform for partners who want to launch prepaid and postpaid cards without becoming a financial institution. Its flagship product, GUARD, is a machine-learning underwriting / credit-risk engine ("Brazil's most accurate credit model") that returns a Guard Score, risk band and credit-limit decision through a real-time partner API. The platform also bundles white-label credit cards (novücard), Visa BIN sponsorship, KYC, anti-fraud, dispute management and Pix/boleto payment processing. Partners integrate over a documented HTTPS API secured with a per-partner X-Partner-Auth token plus IP allow-listing, with a mirrored staging sandbox and asynchronous callback delivery of underwriting results. Backed by Anthemis, Union Square Ventures, Repeat Ventures and SquareOne Capital, alt.bank targets financial inclusion for underbanked consumers.
+Alt Bank, operating under the brand NovüTech, is a Brazilian fintech that provides a fully integrated, turnkey credit‑card and consumer‑credit platform for partners. It enables businesses to launch prepaid and postpaid cards without becoming a financial institution, offering white‑label credit cards, Visa BIN sponsorship, KYC, anti‑fraud, dispute management and Pix/Boleto payment processing. Its flagship product, GUARD, is a machine‑learning underwriting engine that delivers real‑time credit scores, risk bands and credit‑limit decisions via a documented HTTPS API secured with per‑partner tokens and IP allow‑listing. Backed by Anthemis, Union Square Ventures, Repeat Ventures and SquareOne Capital, Alt Bank aims to promote financial inclusion for under‑banked consumers in Brazil.
 
 **Areas:** Company · Fintech · Banking · Credit · Underwriting · Credit Cards · Payments · KYC · Risk Management · Brazil · Financial Inclusion · Banking as a Service
 
@@ -72,8 +72,9 @@ alt.bank (Alt Bank) is a Brazilian fintech providing a fully integrated, turnkey
 
 Everything profiled for Alt Bank is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/alt-bank/](https://apis.io/providers/alt-bank/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (4)
 
+- [GUARD API](https://apis.io/apis/alt-bank/guard-api/) — Real-time consumer credit underwriting / risk-assessment API. Partners POST an underwriting request for a credit-card applicant and receive a Guard Score,…
 - [CC Integration API](https://apis.io/apis/alt-bank/cc-integration-api/) — Credit-card module integration API (private, partner B2B) for issuing and managing alt.bank white-label credit cards.
 - [SDK KYC API](https://apis.io/apis/alt-bank/sdk-kyc-api/) — Identity verification / KYC SDK and API for onboarding and verifying applicants as part of the alt.bank credit and card flows.
 - [Alt Bank Underwriting API](https://apis.io/apis/alt-bank/alt-bank-underwriting-api/) — Credit underwriting and risk scoring for partner card issuance.
@@ -137,7 +138,7 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://altbank.ai)
+- [Website](https://www.novutech.com.br)
 - [Documentation](https://developers.altbank.ai/docs/guard-api)
 - [Getting started](https://developers.altbank.ai/docs/getting-started)
 - [API reference](https://developers.altbank.ai/docs/guard)

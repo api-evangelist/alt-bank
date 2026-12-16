@@ -147,32 +147,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 24.3** — emerging · rubric 0.30.0 · scored 2026-12-05
+**Kin Score 29.5** — thin · rubric 0.35.0 · scored 2026-12-12
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 57.6 |
-| Contract governance | 13.6 |
+| Contract quality | 67.0 |
+| Contract governance | 22.0 |
 | Operational transparency | 7.1 |
-| Developer ergonomics | 18.5 |
-| Access clarity | 0.0 |
+| Developer ergonomics | 13.4 |
+| Access clarity | 8.5 |
 
-**Agent readiness 20.2** — agent-aware
+**Agent readiness 22.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | — |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | derived (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | verified |
-| Agent Skills | derived (partial credit) |
+| Agent Skills | documented (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -188,8 +188,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
 
-**Regulatory alignment 5.4** — Payments
+**Regulatory alignment 13.4** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/alt-bank/](https://apis.io/providers/alt-bank/).
 
